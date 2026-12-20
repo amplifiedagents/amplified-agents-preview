@@ -357,17 +357,15 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#5FD3CB}
 .nav .menu{align-items:center;flex-wrap:nowrap}
 .nav .menu>li{flex:none}
 .nav .menu a,.nav .menu .dd-btn{white-space:nowrap}
-@media (min-width:901px) and (max-width:4000px){.nav{gap:12px}.nav .menu{gap:12px}.nav .menu>li>a,.nav .menu .dd-btn,.dd-btn{font-size:.84rem}.hdr-cta{padding-left:12px;padding-right:12px;font-size:.8rem}.brand .logo,.brand svg{height:46px;width:auto}}
+@media (min-width:901px){.nav{gap:18px}.nav .menu{gap:22px}.nav .menu>li>a,.nav .menu .dd-btn,.dd-btn{font-size:.92rem}}
+@media (min-width:901px) and (max-width:1180px){.nav{gap:12px}.nav .menu{gap:16px}.nav .menu>li>a,.nav .menu .dd-btn,.dd-btn{font-size:.86rem}}
 .hdr-cta{white-space:nowrap;flex-shrink:0}
 .hdr-phone{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:700 .92rem Inter,sans-serif;white-space:nowrap;flex-shrink:0}
 .hdr-phone svg{color:var(--mint);flex:none}
 .hdr-phone:hover{color:var(--mint)}
 
-.dd-about{display:inline-flex;align-items:center;gap:2px}
-.dd-about .dd-link{color:#D6DEE8;text-decoration:none;font-weight:500;white-space:nowrap}
-.dd-about .dd-link:hover,.dd-about .dd-link[aria-current="page"]{color:#fff}
-.dd-about .dd-btn{padding:0 0 0 2px}
-.nav .dd-about .dd-menu{width:200px;left:0}
+.nav .dd-plain .dd-menu{width:240px}
+.nav .dd-plain .dd-menu a{padding:9px 12px}
 .agency-ways h3 a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .fsa-band{background:#0E1A2B;color:#fff;padding:72px 0}
 .fsa-band h2,.fsa-band h3{color:#fff}
@@ -387,7 +385,7 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#5FD3CB}
 .ways article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
 @media(max-width:800px){.statrow,.ways{grid-template-columns:1fr}}
 
-@media (min-width:901px) and (max-width:1180px){.nav{gap:8px}.nav .menu{gap:8px}.hdr-phone{font-size:.8rem;gap:6px}.hdr-cta{padding-left:10px;padding-right:10px;font-size:.78rem}.brand .logo,.brand svg{height:40px;width:auto}}
+@media (min-width:901px) and (max-width:1180px){.hdr-phone{font-size:.84rem;gap:6px}.hdr-cta{padding-left:12px;padding-right:12px;font-size:.82rem}.brand .logo,.brand svg{height:42px;width:auto}}
 .nav .dd{position:relative}
 .dd-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;color:#D6DEE8;font:500 .95rem Inter,sans-serif;cursor:pointer;position:relative}
 .dd-btn:hover,.dd.open .dd-btn{color:#fff}.dd-btn svg{transition:transform .2s}.dd.open .dd-btn svg,.dd:hover .dd-btn svg{transform:rotate(180deg)}
@@ -442,15 +440,10 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#5FD3CB}
  .hdr-phone{margin-left:auto;width:44px;height:44px;justify-content:center;gap:0}
  .hdr-phone .num{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
- .nav.open .dd-about{display:flex;flex-direction:column;align-items:flex-start;gap:0}
- .nav.open .dd-about .dd-link{font-weight:700;color:#fff;pointer-events:auto}
- .nav.open .dd-about .dd-btn{display:none}
- .nav.open .dd-about .dd-menu{display:flex;flex-direction:column;position:static;width:auto;background:none;box-shadow:none;padding:6px 0 4px 18px;grid-template-columns:1fr}
-
  .nav.open ul.menu{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:var(--header-h);left:0;right:0;background:var(--navy);padding:18px 24px;gap:14px;border-bottom:1px solid rgba(255,255,255,.1);max-height:calc(100vh - var(--header-h));overflow:auto}
  .nav .dd{padding:0}.dd-btn{font-weight:700;color:#fff;pointer-events:none}.dd-btn svg{display:none}
  .nav.open .dd .dd-menu{display:grid;grid-template-columns:1fr 1fr;position:static;width:auto;background:none;box-shadow:none;padding:8px 0 0;gap:4px}
- .nav.open .dd.dd-about .dd-menu{display:flex;flex-direction:column;grid-template-columns:1fr;padding:6px 0 4px 18px}
+ .nav.open .dd.dd-plain .dd-menu{display:flex;flex-direction:column;grid-template-columns:1fr}
  .nav .dd .dd-menu::before{display:none}.nav .dd .dd-menu a{padding:6px;color:#D6DEE8}.nav .dd .dd-menu a:hover{background:rgba(255,255,255,.06)}
  .nav .dd:has(> .dd-menu a[aria-current="page"]) > .dd-btn::after{display:none}
  .nav.open .dd .dd-menu a[aria-current="page"]{background:rgba(255,255,255,.1);color:#fff}
@@ -1247,7 +1240,7 @@ main.hm .hm-pkg-feature:hover{background:linear-gradient(120deg,#0E1A2B,#12343a)
  main.hm .hm-way,main.hm .hm-svc{padding:20px 18px}
 }
 </style>
-<link rel="stylesheet" href="/assets/mobile-nav.css?v=2">
+<link rel="stylesheet" href="/assets/mobile-nav.css?v=3">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -1258,8 +1251,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap nav" id="nav">
 <a class="brand" href="/" aria-label="Amplified Agents home"><picture><source srcset="/logo-header-static.svg" media="(prefers-reduced-motion: reduce)"><img class="logo" src="/logo-header-animated.svg" width="153" height="56" alt="Amplified Agents"></picture></a>
-<ul class="menu"><li><a href="/#services">Services</a></li><li class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-team">AI Agents<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu" id="dd-team"><li><a href="/agents/callie-chat-receptionist"><img src="assets/chat-256.webp" alt="" width="256" height="256"><span><b>Callie</b>Chat Receptionist</span></a></li><li><a href="/agents/piper-voice-receptionist"><img src="assets/piper-256.webp" alt="" width="256" height="256"><span><b>Piper</b>Voice Receptionist</span></a></li><li><a href="/agents/sunny-social-media-content-manager"><img src="assets/sunny-256.webp" alt="" width="256" height="256"><span><b>Sunny</b>Social Media &amp; Content Manager</span></a></li><li><a href="/agents/reggie-reputation-specialist"><img src="assets/reggie-256.webp" alt="" width="256" height="256"><span><b>Reggie</b>Reputation Specialist</span></a></li><li><a href="/agents/jeb-ai-sales-assistant"><img src="assets/jeb-256.webp" alt="" width="256" height="256"><span><b>Jeb</b>AI Sales Assistant</span></a></li><li><a href="/agents/magnus-brand-visibility-specialist"><img src="assets/magnus-256.webp" alt="" width="256" height="256"><span><b>Magnus</b>Brand Visibility Specialist</span></a></li><li><a href="/agents/wes-website-report-builder"><img src="assets/wes-256.webp" alt="" width="256" height="256"><span><b>Wes</b>Website &amp; Report Builder</span></a></li><li class="all"><a href="#team">See the whole team →</a></li></ul></li><li><a href="/packages">Packages</a></li><li class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-how">How It Works<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu" id="dd-how"><li><a href="/how-it-works">How It Works</a></li><li><a href="#day">A Day With Your Team</a></li><li><a href="/time-savings-calculator">Savings Calculator</a></li><li><a href="/what-you-get">What You Get</a></li><li><a href="/maps-ranking">Google Maps</a></li><li><a href="/faq">FAQ</a></li></ul></li><li><a href="/products">Products</a></li><li class="dd dd-about"><a class="dd-link" href="/about">About Us</a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-about" aria-label="Open the About Us menu"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu" id="dd-about"><li><a href="/marketing-agency">Agency</a></li><li><a href="/videos">Videos</a></li><li><a href="/blog">Blog</a></li></ul></li><li><a href="#contact">Contact</a></li></ul>
-<a class="hdr-login" href="https://login.amplifyedge.co" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Client Login</a><a class="hdr-phone" href="tel:+19453074221"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="num">(945) 307-4221</span></a><a class="btn btn-teal hdr-cta" href="https://bookmenow.info/book/laurawillis/45-minute" target="_blank" rel="noopener noreferrer">Book a demo</a>
+<ul class="menu"><li class="dd dd-plain"><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-services">Services<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu" id="dd-services"><li><a href="/marketing-agency">Full-Service Agency</a></li><li><a href="/#services">Core Services</a></li><li><a href="/packages">Packages</a></li><li><a href="/products">Products</a></li></ul></li><li class="dd"><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-team">AI Agents<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu" id="dd-team"><li><a href="/agents/callie-chat-receptionist"><img src="assets/chat-256.webp" alt="" width="256" height="256"><span><b>Callie</b>Chat Receptionist</span></a></li><li><a href="/agents/piper-voice-receptionist"><img src="assets/piper-256.webp" alt="" width="256" height="256"><span><b>Piper</b>Voice Receptionist</span></a></li><li><a href="/agents/sunny-social-media-content-manager"><img src="assets/sunny-256.webp" alt="" width="256" height="256"><span><b>Sunny</b>Social Media &amp; Content Manager</span></a></li><li><a href="/agents/reggie-reputation-specialist"><img src="assets/reggie-256.webp" alt="" width="256" height="256"><span><b>Reggie</b>Reputation Specialist</span></a></li><li><a href="/agents/jeb-ai-sales-assistant"><img src="assets/jeb-256.webp" alt="" width="256" height="256"><span><b>Jeb</b>AI Sales Assistant</span></a></li><li><a href="/agents/magnus-brand-visibility-specialist"><img src="assets/magnus-256.webp" alt="" width="256" height="256"><span><b>Magnus</b>Brand Visibility Specialist</span></a></li><li><a href="/agents/wes-website-report-builder"><img src="assets/wes-256.webp" alt="" width="256" height="256"><span><b>Wes</b>Website &amp; Report Builder</span></a></li><li class="all"><a href="/#team">See the whole team →</a></li></ul></li><li class="dd dd-plain"><button class="dd-btn" type="button" aria-expanded="false" aria-controls="dd-resources">Resources<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><ul class="dd-menu" id="dd-resources"><li><a href="/how-it-works">How It Works</a></li><li><a href="/time-savings-calculator">Savings Calculator</a></li><li><a href="/what-you-get">What You Get</a></li><li><a href="/maps-ranking">Google Maps</a></li><li><a href="/videos">Videos</a></li><li><a href="/blog">Blog</a></li><li><a href="/faq">FAQ</a></li></ul></li><li><a href="/about">About</a></li></ul><a class="hdr-login" href="https://login.amplifyedge.co" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Client Login</a><a class="hdr-phone" href="tel:+19453074221"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="num">(945) 307-4221</span></a><a class="btn btn-teal hdr-cta" href="https://bookmenow.info/book/laurawillis/45-minute" target="_blank" rel="noopener noreferrer">Book a demo</a>
 <button class="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </div></header>
 
@@ -2074,6 +2066,6 @@ window.openChat=function(){var id="43fea12b-f349-11f1-8ccc-3e7571a5db54";if(wind
 
 
 <script type="module" src="/assets/js/home-3d.js"></script>
-<script src="/assets/js/mobile-nav.js?v=2" defer></script>
+<script src="/assets/js/mobile-nav.js?v=3" defer></script>
 </body>
 </html>

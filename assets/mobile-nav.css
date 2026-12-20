@@ -13,17 +13,12 @@
  .nav.open ul.menu{padding:6px 20px 18px;gap:0;max-height:calc(100vh - var(--header-h));max-height:calc(100dvh - var(--header-h));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;box-shadow:0 24px 40px rgba(0,0,0,.35)}
  .nav.open ul.menu>li{border-bottom:1px solid rgba(255,255,255,.08);min-width:0}
  .nav.open ul.menu>li.mnav-hide{display:none}
- .nav.open ul.menu>li>a,.nav.open ul.menu>li.dd>.dd-btn,.nav.open ul.menu>li.dd-about>.dd-link{display:flex;align-items:center;min-height:50px;width:100%;padding:0 2px;font:600 1rem/1.2 Inter,sans-serif;color:#fff;text-decoration:none}
+ .nav.open ul.menu>li>a,.nav.open ul.menu>li.dd>.dd-btn{display:flex;align-items:center;min-height:50px;width:100%;padding:0 2px;font:600 1rem/1.2 Inter,sans-serif;color:#fff;text-decoration:none}
  .nav.open ul.menu>li>a::after,.nav.open ul.menu .dd-link::after{display:none}
  .nav.open ul.menu>li.dd>.dd-btn{justify-content:space-between;pointer-events:auto;cursor:pointer;background:none;border:0;text-align:left;-webkit-tap-highlight-color:transparent}
  .nav.open ul.menu>li.dd>.dd-btn svg{display:block;width:16px;height:16px;flex:none;color:var(--mint);transform:none;transition:transform .2s}
  .nav.open ul.menu>li.dd.open>.dd-btn svg{transform:rotate(180deg)}
  .nav.open ul.menu>li.dd>.dd-btn::after{display:none}
- /* About Us: link to the page + chevron toggle on one row */
- .nav.open ul.menu>li.dd-about{display:flex;flex-direction:row;flex-wrap:wrap;align-items:center;gap:0}
- .nav.open ul.menu>li.dd-about>.dd-link{flex:1;width:auto}
- .nav.open ul.menu>li.dd-about>.dd-btn{display:flex;width:50px;justify-content:flex-end}
- .nav.open ul.menu>li.dd-about>.dd-menu{flex-basis:100%}
  /* groups start closed */
  .nav.open ul.menu>li.dd>.dd-menu{display:none}
  .nav.open ul.menu>li.dd.open>.dd-menu{display:flex;flex-direction:column;position:static;width:auto;background:none;box-shadow:none;margin:0;padding:0 0 10px 6px;gap:0;grid-template-columns:none}
