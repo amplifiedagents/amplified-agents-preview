@@ -992,11 +992,32 @@ main[id],main [id]{scroll-margin-top:calc(var(--header-h) + 20px)}
 .post{max-width:760px;margin:0 auto}
 .post .byline{display:block;margin:0 0 8px;letter-spacing:.04em}
 .post h2{font-size:1.5rem;margin:1.5em 0 .45em}
+.post h3{font-size:1.15rem;margin:1.15em 0 .4em}
 .post p,.post li{color:#3D4A5A;line-height:1.75}
 .post ul,.post ol{margin:0 0 1em;padding-left:1.25em}
 .post li{margin:0 0 .45em}
 .post .vframe{margin:0.35em 0 0}
 .post .faq{margin-top:8px}
+.post .quick-answer{background:var(--teal-l);border:1px solid rgba(18,163,154,.4);border-radius:18px;padding:18px 20px;margin:0 0 1.5em}
+.post .quick-answer .qa-label{display:block;margin:0 0 8px;font:800 .74rem Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-d)}
+.post .quick-answer p{margin:0;color:var(--navy);font-weight:500}
+.post-cmp-wrap{margin:0 0 1.2em}
+.post-cmp{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;font-size:.9rem}
+.post-cmp th,.post-cmp td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;color:#3D4A5A}
+.post-cmp tr:last-child td{border-bottom:0}
+.post-cmp th{background:var(--navy);color:#fff;font-family:Montserrat,sans-serif;font-size:.78rem;font-weight:700}
+.post-cmp td:first-child{font-weight:700;color:var(--navy)}
+@media (max-width:760px){
+ .post-cmp,.post-cmp tbody,.post-cmp tr,.post-cmp td{display:block;width:100%;box-sizing:border-box}
+ .post-cmp{border:0;border-radius:0;background:transparent;overflow:visible}
+ .post-cmp thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .post-cmp tbody{display:grid;gap:14px}
+ .post-cmp tbody tr{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+ .post-cmp td{padding:0;border:0}
+ .post-cmp td:first-child{font-size:1.02rem;margin-bottom:4px}
+ .post-cmp td[data-label]{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+ .post-cmp td[data-label]::before{content:attr(data-label);display:block;margin-bottom:4px;font:800 .7rem Montserrat,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--teal-d)}
+}
 .post-cta{background:radial-gradient(500px 180px at 100% 0,rgba(18,163,154,.35),transparent 60%),var(--navy);color:#fff;border-radius:22px;padding:28px 28px 24px;margin-top:36px}
 .post-cta h2{color:#fff;font-size:1.45rem;margin:0 0 8px}
 .post-cta p{color:#C5D2E0}

@@ -344,6 +344,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/ai-marketing-for-small-businesses-2027.html"
+  to = "/blog/ai-marketing-for-small-businesses-2027"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/ai-email-and-text-campaigns.html"
   to = "/blog/ai-email-and-text-campaigns"
   status = 301
