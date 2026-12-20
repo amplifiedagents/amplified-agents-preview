@@ -644,18 +644,19 @@ main[id],main [id]{scroll-margin-top:calc(var(--header-h) + 20px)}
 .calc-field input{border:0;outline:0;font:inherit;font-size:.95rem;padding:10px 8px;width:100%;min-width:0;background:transparent}
 .calc-ind{width:100%;font:inherit;font-size:.95rem;padding:11px 12px;border:1.5px solid var(--line);border-radius:12px;background:#fff;margin:0 0 10px}
 .calc-sub{margin:16px 0 4px;font:800 .76rem Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-d)}
-.calc-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.calc-tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px}
-.calc-tile b{display:block;font:900 1.5rem Montserrat,sans-serif;letter-spacing:-.02em;color:#fff}
-.calc-tile span{font-size:.82rem;color:#B9C6D6}
-.calc-tile.big{grid-column:1/-1;background:rgba(43,217,197,.14);border-color:rgba(43,217,197,.35)}.calc-tile.big b{font-size:2.1rem;color:var(--mint)}
+.calc-tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.calc-tile{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:14px;min-width:0;container-type:inline-size}
+.calc-tile b{display:block;font:900 1.5rem Montserrat,sans-serif;letter-spacing:-.02em;color:#fff;white-space:nowrap;font-variant-numeric:tabular-nums;line-height:1.15}
+.calc-tile span{display:block;font-size:.82rem;color:#B9C6D6;line-height:1.3}
+.calc-tile.big,.calc-tile-wide{grid-column:1/-1}
+.calc-tile.big{background:rgba(43,217,197,.14);border-color:rgba(43,217,197,.35)}.calc-tile.big b{font-size:2.1rem;color:var(--mint)}
 .calc-ctx,.calc-note{font-size:.85rem;color:#C5D2E0;margin:14px 0 0;line-height:1.5}
 .calc-note{font-size:.8rem;color:#9FB0C3}
 .calc-out .btn{margin-top:18px;width:100%;justify-content:center}
 .calc-how{margin-top:14px;font-size:.82rem;color:#C5D2E0}.calc-how summary{cursor:pointer;font-weight:700;color:var(--mint)}
 .calc-how ul{margin:8px 0 0;padding-left:18px;line-height:1.55}
 @media (max-width:900px){.calc{grid-template-columns:1fr}.calc-out{position:static}}
-@media (max-width:420px){.calc-row{grid-template-columns:1fr}.calc-tiles{grid-template-columns:1fr}}
+@media (max-width:420px){.calc-row{grid-template-columns:1fr}}
 
 .ad-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:36px}
 .ad-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px}
@@ -1178,15 +1179,20 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .calc,.calc.ts-calc{grid-template-columns:minmax(0,1fr)}
  .calc-in,.calc-out{min-width:0;max-width:100%}
  .calc-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
- .calc-tile{min-width:0}
- .calc-tile b{overflow-wrap:anywhere}
+ .calc-tile{min-width:0;padding:12px}
+ .calc-tile b{white-space:nowrap;overflow-wrap:normal;word-break:keep-all;font-size:clamp(1.05rem,12cqi,1.5rem)}
+ .calc-tile.big b{font-size:clamp(1.55rem,8.5cqi,2.1rem)}
+ .calc-tile span{font-size:.78rem}
+ .calc-out{padding:18px}
+ .ts-calc .calc-tile.big{grid-column:auto}
+ .ts-calc .calc-tile.big b{font-size:clamp(1.05rem,12cqi,1.7rem)}
  .calc-ctx,.calc-note,.calc-how{overflow-wrap:break-word}
  .calc-out .btn{white-space:normal;text-align:center;max-width:100%;padding-left:14px;padding-right:14px}
  /* safety net: body overflow-x:hidden stays as the fallback; clip does not create a scroll box, so the sticky header keeps working */
  body{overflow-x:hidden}
  @supports (overflow-x:clip){html,body{overflow-x:clip}}
 }
-@media (max-width:420px){.calc-tiles{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:420px){.calc-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* iOS Safari zooms in when a form field under 16px gets focus, which leaves the page pannable. Keep every field at 16px on phones and tablets */
 @media (max-width:900px),(hover:none) and (pointer:coarse){
  input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px!important}
