@@ -265,7 +265,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </article>
 <div class="pteaser p4">
 <article class="pt reveal" style="--rd:0ms">
-<div class="pt-video vframe" id="vid-site-starter" data-video="-rfCk6QvVGU"></div>
+<div class="pt-video vframe" id="vid-site-starter" data-video="-rfCk6QvVGU" data-title="Site Starter: A Website You Run Yourself | Amplified Agents"></div>
 <p class="style">Your website</p>
 <h3 id="site-starter">Site Starter</h3>
 <p class="pr pr-ask">Call for pricing</p>
@@ -282,7 +282,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <p>You must call to purchase or sign up. <a href="tel:+19453074221">Call (945) 307-4221 to sign up</a>.</p></div></div>
 </article>
 <article class="pt reveal" style="--rd:100ms">
-<div class="pt-video vframe" id="vid-presence-power" data-video="GlUauWAPWhw"></div>
+<div class="pt-video vframe" id="vid-presence-power" data-video="GlUauWAPWhw" data-title="Presence Power: Get Found With AI Agents | Amplified Agents"></div>
 <p class="style">Get found</p>
 <h3 id="presence-power">Presence Power</h3>
 <p class="pr pr-ask">Call for pricing</p>
@@ -489,26 +489,30 @@ window.openChat=function(){var id="43fea12b-f349-11f1-8ccc-3e7571a5db54";if(wind
 <script>
 (function(){
   var play='<span class="play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="#fff" d="M9 7.2v9.6l8-4.8z"/></svg></span>';
-  document.querySelectorAll('.pt-video[data-video]').forEach(function(box){
-    if(box.querySelector('.yt-lite')) return;
+  function videoTitle(box){
+    var card=box.closest('article');
+    var heading=card && card.querySelector('h3');
+    return box.getAttribute('data-title') || ((heading ? heading.textContent.trim() : 'Package') + ' video');
+  }
+  function mountLite(box){
+    if(!box || box.querySelector('.yt-lite')) return;
     var id=box.getAttribute('data-video');
     if(!id || !/^[A-Za-z0-9_-]{11}$/.test(id)) return;
     var slot=box.querySelector('.pt-slot');
     if(slot) slot.hidden=true;
-    var card=box.closest('article');
-    var heading=card && card.querySelector('h3');
-    var title=box.getAttribute('data-title') || ((heading ? heading.textContent.trim() : 'Package') + ' video');
+    var title=videoTitle(box);
     var btn=document.createElement('button');
     btn.className='yt-lite';
     btn.type='button';
     btn.setAttribute('data-id', id);
     btn.setAttribute('data-title', title);
     btn.setAttribute('aria-label', 'Play video: ' + title);
+    btn.style.backgroundImage='url("https://i.ytimg.com/vi/'+id+'/hqdefault.jpg")';
     var img=document.createElement('img');
     img.alt='';
     img.width=1280;
     img.height=720;
-    img.loading='lazy';
+    img.loading='eager';
     img.decoding='async';
     img.src='https://i.ytimg.com/vi/'+id+'/maxresdefault.jpg';
     img.setAttribute('data-fallback', 'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');
@@ -529,18 +533,60 @@ window.openChat=function(){var id="43fea12b-f349-11f1-8ccc-3e7571a5db54";if(wind
     btn.appendChild(img);
     btn.insertAdjacentHTML('beforeend', play);
     box.appendChild(btn);
-  });
-  document.querySelectorAll('.yt-lite').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var frame=document.createElement('iframe');
-      frame.src='https://www.youtube-nocookie.com/embed/'+btn.getAttribute('data-id')+'?autoplay=1';
-      frame.title=btn.getAttribute('data-title')||'Video';
-      frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
-      frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
-      frame.allowFullscreen=true;
-      btn.parentNode.replaceChild(frame, btn);
+  }
+  function restoreLite(box){
+    var frame=box && box.querySelector('iframe');
+    if(!frame) return;
+    frame.remove();
+    mountLite(box);
+  }
+  function playLite(btn){
+    var box=btn.parentNode;
+    if(!box) return;
+    document.querySelectorAll('.pt-video[data-video]').forEach(function(other){
+      if(other!==box) restoreLite(other);
     });
+    var id=btn.getAttribute('data-id');
+    var frame=document.createElement('iframe');
+    frame.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0';
+    frame.title=btn.getAttribute('data-title')||'Video';
+    frame.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+    frame.setAttribute('referrerpolicy','strict-origin-when-cross-origin');
+    frame.setAttribute('playsinline','');
+    frame.allowFullscreen=true;
+    box.replaceChild(frame, btn);
+  }
+  document.querySelectorAll('.pt-video[data-video]').forEach(mountLite);
+  document.addEventListener('click', function(e){
+    var btn=e.target && e.target.closest ? e.target.closest('.pt-video .yt-lite') : null;
+    if(!btn) return;
+    playLite(btn);
   });
+})();
+</script>
+<script>
+/* Keep the Callie chat panel from covering the Full Workforce card on tablet widths. */
+(function(){
+  function parkChat(){
+    var frame=document.querySelector('iframe[id^="webchat-floating-iframe"]');
+    var grid=document.querySelector('.pteaser.p4');
+    if(!frame||!grid) return;
+    var applied=0;
+    var match=(frame.style.transform||'').match(/translateY\(([-\d.]+)px\)/);
+    if(match) applied=parseFloat(match[1])||0;
+    var sr=grid.getBoundingClientRect();
+    var fr=frame.getBoundingClientRect();
+    var naturalTop=fr.top-applied;
+    var naturalBottom=fr.bottom-applied;
+    var covers=sr.bottom>72 && fr.width>160 && naturalTop<sr.bottom-20 && fr.left<sr.right-24 && naturalBottom>sr.top+40;
+    var shift=covers ? Math.max(0, Math.round(sr.bottom-naturalTop+18)) : 0;
+    if(Math.abs(shift-applied)>1) frame.style.transform=shift ? 'translateY('+shift+'px)' : '';
+  }
+  window.addEventListener('scroll', function(){ requestAnimationFrame(parkChat); }, {passive:true});
+  window.addEventListener('resize', parkChat);
+  var parkTicks=0;
+  var parkTimer=setInterval(function(){ parkChat(); if(++parkTicks>40) clearInterval(parkTimer); }, 250);
+  if(window.MutationObserver) new MutationObserver(parkChat).observe(document.body, {childList:true});
 })();
 </script>
 
