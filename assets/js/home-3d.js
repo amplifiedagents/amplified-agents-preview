@@ -338,9 +338,13 @@
   }
 
   function hideVendorCredit() {
-    function sweep(root) {
+    function inSiteContent(el) {
+      return !!(el.closest && el.closest("main, header, footer"));
+    }
+    function sweep(root, skipSiteContent) {
       if (!root || !root.querySelectorAll) return;
       root.querySelectorAll("a, span, p, div").forEach(function (el) {
+        if (skipSiteContent && inSiteContent(el)) return;
         var text = "";
         for (var i = 0; i < el.childNodes.length; i++) {
           if (el.childNodes[i].nodeType === 3) text += el.childNodes[i].nodeValue;
@@ -349,9 +353,9 @@
       });
     }
     function pass() {
-      sweep(document);
+      sweep(document, true);
       document.querySelectorAll("iframe").forEach(function (frame) {
-        try { sweep(frame.contentDocument); } catch (err) {}
+        try { sweep(frame.contentDocument, false); } catch (err) {}
       });
     }
     pass();
