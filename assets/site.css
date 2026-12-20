@@ -314,18 +314,16 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#5FD3CB}
 .nav .menu{align-items:center;flex-wrap:nowrap}
 .nav .menu>li{flex:none}
 .nav .menu a,.nav .menu .dd-btn{white-space:nowrap}
-/* Videos and Blog sit in the same bar, so the desktop menu tightens before it overflows. */
-@media (min-width:901px) and (max-width:4000px){.nav{gap:12px}.nav .menu{gap:12px}.nav .menu>li>a,.nav .menu .dd-btn,.dd-btn{font-size:.84rem}.hdr-cta{padding-left:12px;padding-right:12px;font-size:.8rem}.brand .logo,.brand svg{height:46px;width:auto}}
+/* Four center items leave room for comfortable desktop spacing. */
+@media (min-width:901px){.nav{gap:18px}.nav .menu{gap:22px}.nav .menu>li>a,.nav .menu .dd-btn,.dd-btn{font-size:.92rem}}
+@media (min-width:901px) and (max-width:1180px){.nav{gap:12px}.nav .menu{gap:16px}.nav .menu>li>a,.nav .menu .dd-btn,.dd-btn{font-size:.86rem}}
 .hdr-cta{white-space:nowrap;flex-shrink:0}
 .hdr-phone{display:inline-flex;align-items:center;gap:8px;color:#fff;text-decoration:none;font:700 .92rem Inter,sans-serif;white-space:nowrap;flex-shrink:0}
 .hdr-phone svg{color:var(--mint);flex:none}
 .hdr-phone:hover{color:var(--mint)}
 
-.dd-about{display:inline-flex;align-items:center;gap:2px}
-.dd-about .dd-link{color:#D6DEE8;text-decoration:none;font-weight:500;white-space:nowrap}
-.dd-about .dd-link:hover,.dd-about .dd-link[aria-current="page"]{color:#fff}
-.dd-about .dd-btn{padding:0 0 0 2px}
-.nav .dd-about .dd-menu{width:200px;left:0}
+.nav .dd-plain .dd-menu{width:240px}
+.nav .dd-plain .dd-menu a{padding:9px 12px}
 .agency-ways h3 a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .fsa-band{background:#0E1A2B;color:#fff;padding:72px 0}
 .fsa-band h2,.fsa-band h3{color:#fff}
@@ -345,7 +343,7 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#5FD3CB}
 .ways article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
 @media(max-width:800px){.statrow,.ways{grid-template-columns:1fr}}
 
-@media (min-width:901px) and (max-width:1180px){.nav{gap:8px}.nav .menu{gap:8px}.hdr-phone{font-size:.8rem;gap:6px}.hdr-cta{padding-left:10px;padding-right:10px;font-size:.78rem}.brand .logo,.brand svg{height:40px;width:auto}}
+@media (min-width:901px) and (max-width:1180px){.hdr-phone{font-size:.84rem;gap:6px}.hdr-cta{padding-left:12px;padding-right:12px;font-size:.82rem}.brand .logo,.brand svg{height:42px;width:auto}}
 .nav .dd{position:relative}
 .dd-btn{display:inline-flex;align-items:center;gap:6px;background:none;border:0;padding:0;color:#D6DEE8;font:500 .95rem Inter,sans-serif;cursor:pointer;position:relative}
 .dd-btn:hover,.dd.open .dd-btn{color:#fff}.dd-btn svg{transition:transform .2s}.dd.open .dd-btn svg,.dd:hover .dd-btn svg{transform:rotate(180deg)}
@@ -400,15 +398,10 @@ footer a{color:#fff;text-decoration:none}footer a:hover{color:#5FD3CB}
  .hdr-phone{margin-left:auto;width:44px;height:44px;justify-content:center;gap:0}
  .hdr-phone .num{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 
- .nav.open .dd-about{display:flex;flex-direction:column;align-items:flex-start;gap:0}
- .nav.open .dd-about .dd-link{font-weight:700;color:#fff;pointer-events:auto}
- .nav.open .dd-about .dd-btn{display:none}
- .nav.open .dd-about .dd-menu{display:flex;flex-direction:column;position:static;width:auto;background:none;box-shadow:none;padding:6px 0 4px 18px;grid-template-columns:1fr}
-
  .nav.open ul.menu{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:var(--header-h);left:0;right:0;background:var(--navy);padding:18px 24px;gap:14px;border-bottom:1px solid rgba(255,255,255,.1);max-height:calc(100vh - var(--header-h));overflow:auto}
  .nav .dd{padding:0}.dd-btn{font-weight:700;color:#fff;pointer-events:none}.dd-btn svg{display:none}
  .nav.open .dd .dd-menu{display:grid;grid-template-columns:1fr 1fr;position:static;width:auto;background:none;box-shadow:none;padding:8px 0 0;gap:4px}
- .nav.open .dd.dd-about .dd-menu{display:flex;flex-direction:column;grid-template-columns:1fr;padding:6px 0 4px 18px}
+ .nav.open .dd.dd-plain .dd-menu{display:flex;flex-direction:column;grid-template-columns:1fr}
  .nav .dd .dd-menu::before{display:none}.nav .dd .dd-menu a{padding:6px;color:#D6DEE8}.nav .dd .dd-menu a:hover{background:rgba(255,255,255,.06)}
  .nav .dd:has(> .dd-menu a[aria-current="page"]) > .dd-btn::after{display:none}
  .nav.open .dd .dd-menu a[aria-current="page"]{background:rgba(255,255,255,.1);color:#fff}
