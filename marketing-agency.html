@@ -41,6 +41,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Organization",
+      "@id": "https://amplifiedagents.ai/#organization",
+      "name": "Amplified Agents",
+      "url": "https://amplifiedagents.ai",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Amplify Edge",
+        "url": "https://amplify-edge.com"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://amplifiedagents.ai/#website",
+      "name": "Amplified Agents",
+      "url": "https://amplifiedagents.ai",
+      "publisher": {"@id": "https://amplifiedagents.ai/#organization"}
+    },
+    {
       "@type": "WebPage",
       "@id": "https://amplifiedagents.ai/marketing-agency#webpage",
       "url": "https://amplifiedagents.ai/marketing-agency",
@@ -75,7 +93,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@id": "https://amplifiedagents.ai/marketing-agency#faq",
       "url": "https://amplifiedagents.ai/marketing-agency",
       "isPartOf": {"@id": "https://amplifiedagents.ai/marketing-agency#webpage"},
-      "mainEntity": [{"@type":"Question","name":"What does a full-service marketing agency do?","acceptedAnswer":{"@type":"Answer","text":"It runs your marketing for you. With Amplified Agents, that can mean your website, search and AI search, Google Business Profile, reviews, social media, email and text, paid ads, your CRM, and AI agents that answer and follow up. You pick what is in the plan."}},{"@type":"Question","name":"Do I have to buy a package to hire the agency?","acceptedAnswer":{"@type":"Answer","text":"No. You can hire Amplified Agents as your custom agency without a package. The packages and the AI agents are there when they fit."}},{"@type":"Question","name":"How much does the agency cost?","acceptedAnswer":{"@type":"Answer","text":"Every plan is custom, so the price depends on the work. Our goal is to run all of your marketing in-house for a typical agency fee. Ad spend is paid separately. Call (945) 307-4221 or book a demo for a quote."}},{"@type":"Question","name":"Do you work with my industry and size of business?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work with businesses of all sizes and in all industries, from a single location to companies with many."}},{"@type":"Question","name":"Will AI agents replace the people on my account?","acceptedAnswer":{"@type":"Answer","text":"No. Our team of professional marketers sets up, manages, and checks the work. AI agents handle the steady, repeat tasks so our people can spend their time on strategy and on you."}},{"@type":"Question","name":"Can you build a custom website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our team builds custom websites and looks after them. A custom website is call for pricing."}},{"@type":"Question","name":"Do you promise rankings?","acceptedAnswer":{"@type":"Answer","text":"No. No plan promises a ranking, a map position, or a mention in an AI answer. We show you what we did and what changed."}}]
+      "mainEntity": [
+        {"@type":"Question","name":"What does a full-service marketing agency do?","acceptedAnswer":{"@type":"Answer","text":"It runs your marketing for you. With Amplified Agents, that can mean your website, search and AI search, Google Business Profile, reviews, social media, email and text, paid ads, your CRM, and AI agents that answer and follow up. You pick what is in the plan."}},
+        {"@type":"Question","name":"Do I have to buy a package to hire the agency?","acceptedAnswer":{"@type":"Answer","text":"No. You can hire Amplified Agents as your custom agency without a package. The packages and the AI agents are there when they fit."}},
+        {"@type":"Question","name":"How much does the agency cost?","acceptedAnswer":{"@type":"Answer","text":"Every plan is custom, so the price depends on the work. Our goal is to run all of your marketing in-house for a typical agency fee. Ad spend is paid separately. Call (945) 307-4221 or book a demo for a quote."}},
+        {"@type":"Question","name":"Do you work with my industry and size of business?","acceptedAnswer":{"@type":"Answer","text":"Yes. We work with businesses of all sizes and in all industries, from a single location to companies with many."}},
+        {"@type":"Question","name":"Will AI agents replace the people on my account?","acceptedAnswer":{"@type":"Answer","text":"No. Our team of professional marketers sets up, manages, and checks the work. AI agents handle the steady, repeat tasks so our people can spend their time on strategy and on you."}},
+        {"@type":"Question","name":"Can you build a custom website?","acceptedAnswer":{"@type":"Answer","text":"Yes. Our team builds custom websites and looks after them. A custom website is call for pricing."}},
+        {"@type":"Question","name":"Do you promise rankings?","acceptedAnswer":{"@type":"Answer","text":"No. No plan promises a ranking, a map position, or a mention in an AI answer. We show you what we did and what changed."}},
+        {"@type":"Question","name":"How are Amplified Agents and Amplify Edge related?","acceptedAnswer":{"@type":"Answer","text":"Amplified Agents is powered by sister full-service marketing agency Amplify Edge. Working together gives businesses one unified team — over 65 years of hands-on marketing expertise for strategy, websites, SEO, and paid ads, paired with seven AI agents handling calls, chat, reviews, listings, and follow-up around the clock."}}
+      ]
     }
   ]
 }
@@ -92,6 +119,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .ag-proof li:first-child{border-top:0;padding-top:0}
 .ag-proof b{display:block;font:800 1.35rem Montserrat,sans-serif;color:#fff}
 .ag-proof span{color:#C5D2E0;font-size:.95rem}
+.ag-proof a{color:#5FD3CB;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.ag-proof a:hover,.ag-proof a:focus-visible{color:#fff}
+.ahero .agency-note a{color:#5FD3CB;text-decoration:underline;text-underline-offset:3px}
+.ahero .agency-note a:hover,.ahero .agency-note a:focus-visible{color:#fff}
+.ag-edge{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:32px;align-items:center;margin-top:36px;background:#0E1A2B;color:#fff;border-radius:24px;padding:32px 30px}
+.ag-edge-logo{display:inline-flex;align-items:center;justify-content:center;padding:8px 0}
+.ag-edge-logo img{width:min(100%,220px);height:auto}
+.ag-edge h3{color:#fff;margin:0 0 12px;font-size:clamp(1.25rem,2vw,1.55rem)}
+.ag-edge p{color:#C5D2E0;margin:0 0 12px}
+.ag-edge .hbtns{justify-content:flex-start;margin-top:18px}
+.ag-edge-more{margin:16px 0 0}
+.ag-edge-more a{color:#5FD3CB;font-weight:600;text-decoration:none}
+.ag-edge-more a:hover,.ag-edge-more a:focus-visible{text-decoration:underline;color:#fff}
 .ag-intro{max-width:760px}
 .ag-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:8px 0 24px}
 .ag-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:0 0 24px}
@@ -109,7 +149,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .soft .ag-chips span{background:#fff}
 #agency-faq .faq{min-width:0}
 @media(max-width:1060px){.ag-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){.ag-split,.ag-two,.ag-grid{grid-template-columns:minmax(0,1fr)}.ag-split{gap:28px}.ag-proof{position:static}}
+@media(max-width:800px){.ag-split,.ag-two,.ag-grid,.ag-edge{grid-template-columns:minmax(0,1fr)}.ag-split{gap:28px}.ag-proof{position:static}.ag-edge{gap:20px;padding:26px 22px}}
 </style>
 </head>
 <body>
@@ -132,14 +172,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
  <span class="eyebrow">Agency</span>
  <h1>Full-service marketing agency</h1>
  <p class="lead">Hire Amplified Agents to run your marketing. You get a fully staffed team of professional marketers plus AI agents, for businesses of all sizes and in all industries.</p>
- <p class="agency-note">Our team brings over 65 years of marketing expertise across many industries. We are certified and trained in AI, and in putting AI agents to work inside a client's marketing.</p>
+ <p class="agency-note">Full-service marketing delivered in partnership with sister agency <a href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">Amplify Edge</a>, combining over 65 years of marketing expertise with seven AI agents. We are certified and trained in AI, and in putting AI agents to work inside a client's marketing.</p>
  <div class="hbtns">
   <a class="btn btn-teal" href="https://bookmenow.info/book/laurawillis/45-minute">Book a demo</a>
   <a class="btn btn-ghost" href="tel:+19453074221">Call (945) 307-4221</a>
  </div>
 </div></section>
 
-<section class="sec" id="experience"><div class="wrap ag-split">
+<section class="sec" id="experience"><div class="wrap">
+ <div class="ag-split">
  <div class="ag-story">
   <div class="shead"><span class="eyebrow">Experience behind the agency</span><h2>Built by people who have done this work for years</h2></div>
   <p>Our founder has spent years inside national digital marketing companies, working with major accounts and helping owners build marketing plans that fit their goals and budget.</p>
@@ -157,11 +198,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h3>At a glance</h3>
   <ul>
    <li><b>65+ years</b><span>of marketing expertise across many industries</span></li>
+   <li><b>Backed by</b><span><a href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">Amplify Edge</a></span></li>
    <li><b>Google Partner</b><span>partner status with Google</span></li>
    <li><b>Meta &amp; TikTok Partner</b><span>partner status with Meta and TikTok</span></li>
    <li><b>Certified in AI</b><span>and trained to put AI agents to work in your marketing</span></li>
    <li><b>Both sides</b><span>client strategy, plus the technology that delivers it</span></li>
   </ul>
+ </aside>
+ </div>
+ <aside class="ag-edge" aria-labelledby="powered-by-edge">
+  <a class="ag-edge-logo" href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">
+   <img src="/assets/amplify-edge-on-dark.png" width="731" height="112" alt="Amplify Edge">
+  </a>
+  <div>
+   <h3 id="powered-by-edge">Powered by Amplify Edge</h3>
+   <p>Amplify Edge is the established full-service marketing agency behind the strategy, websites, SEO/AEO, and paid ads. Amplified Agents is powered by Amplify Edge and pairs that experienced agency team with seven AI agents that handle calls, chat, reviews, listings, and follow-up around the clock.</p>
+   <p>Book a demo or call us, and we will talk through a plan that fits your business.</p>
+   <div class="hbtns">
+    <a class="btn btn-teal" href="https://bookmenow.info/book/laurawillis/45-minute">Book a demo</a>
+    <a class="btn btn-ghost" href="tel:+19453074221">Call (945) 307-4221</a>
+   </div>
+   <p class="ag-edge-more"><a href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">Visit amplify-edge.com →</a></p>
+  </div>
  </aside>
 </div></section>
 
@@ -225,6 +283,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <details><summary><h3>Will AI agents replace the people on my account?</h3></summary><p>No. Our team of professional marketers sets up, manages, and checks the work. AI agents handle the steady, repeat tasks so our people can spend their time on strategy and on you.</p></details>
   <details><summary><h3>Can you build a custom website?</h3></summary><p>Yes. Our team builds custom websites and looks after them. A custom website is call for pricing.</p></details>
   <details><summary><h3>Do you promise rankings?</h3></summary><p>No. No plan promises a ranking, a map position, or a mention in an AI answer. We show you what we did and what changed.</p></details>
+  <details><summary><h3>How are Amplified Agents and Amplify Edge related?</h3></summary><p>Amplified Agents is powered by sister full-service marketing agency <a href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">Amplify Edge</a>. Working together gives businesses one unified team — over 65 years of hands-on marketing expertise for strategy, websites, SEO, and paid ads, paired with seven AI agents handling calls, chat, reviews, listings, and follow-up around the clock.</p></details>
  </div>
 </div></section>
 
