@@ -128,10 +128,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .ag-edge-logo img{width:min(100%,220px);height:auto}
 .ag-edge h3{color:#fff;margin:0 0 12px;font-size:clamp(1.25rem,2vw,1.55rem)}
 .ag-edge p{color:#C5D2E0;margin:0 0 12px}
-.ag-edge .hbtns{justify-content:flex-start;margin-top:18px}
-.ag-edge-more{margin:16px 0 0}
-.ag-edge-more a{color:#5FD3CB;font-weight:600;text-decoration:none}
-.ag-edge-more a:hover,.ag-edge-more a:focus-visible{text-decoration:underline;color:#fff}
+.ag-edge .hbtns{justify-content:flex-start;align-items:center;gap:14px;margin-top:18px}
+.ag-edge .btn-edge{background:transparent;color:#5FD3CB;box-shadow:inset 0 0 0 1.5px rgba(95,211,203,.72)}
+.ag-edge .btn-edge:hover,.ag-edge .btn-edge:focus-visible{background:rgba(95,211,203,.12);color:#fff;box-shadow:inset 0 0 0 1.5px #5FD3CB}
 .ag-intro{max-width:760px}
 .ag-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:8px 0 24px}
 .ag-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:0 0 24px}
@@ -149,7 +148,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .soft .ag-chips span{background:#fff}
 #agency-faq .faq{min-width:0}
 @media(max-width:1060px){.ag-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:800px){.ag-split,.ag-two,.ag-grid,.ag-edge{grid-template-columns:minmax(0,1fr)}.ag-split{gap:28px}.ag-proof{position:static}.ag-edge{gap:20px;padding:26px 22px}}
+@media(max-width:800px){.ag-split,.ag-two,.ag-grid,.ag-edge{grid-template-columns:minmax(0,1fr)}.ag-split{gap:28px}.ag-proof{position:static}.ag-edge{gap:20px;padding:26px 22px}.ag-edge .hbtns{gap:14px}}
+@media(max-width:600px){.ag-edge .hbtns{gap:14px;row-gap:16px}.ag-edge .hbtns .btn{padding:12px 18px;min-height:44px;white-space:normal;text-align:center}}
 </style>
 </head>
 <body>
@@ -216,8 +216,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
    <div class="hbtns">
     <a class="btn btn-teal" href="https://bookmenow.info/book/laurawillis/45-minute">Book a demo</a>
     <a class="btn btn-ghost" href="tel:+19453074221">Call (945) 307-4221</a>
+    <a class="btn btn-edge" href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">Visit amplify-edge.com <span class="arr">→</span></a>
    </div>
-   <p class="ag-edge-more"><a href="https://amplify-edge.com" target="_blank" rel="noopener noreferrer">Visit amplify-edge.com →</a></p>
   </div>
  </aside>
 </div></section>
