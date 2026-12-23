@@ -36,9 +36,6 @@
 .ix-more{margin-top:36px;padding:28px;border-radius:28px;background:rgba(255,255,255,.05);border:1px solid rgba(95,211,203,.2)}
 .ix-more h3{margin:0 0 8px;color:#fff;font-size:clamp(1.25rem,2vw,1.55rem)}
 .ix-more > p{margin:0 0 18px;color:#C5D2E0;max-width:720px}
-.ix-more-index{margin:-6px 0 18px;color:#C5D2E0;max-width:760px;font-size:.95rem;line-height:1.55}
-.ix-more-index a{color:#5FD3CB;font-weight:700;text-decoration:none}
-.ix-more-index a:hover,.ix-more-index a:focus-visible{color:#fff;text-decoration:underline}
 .ix-pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
 .ix-pill{appearance:none;border:1.5px solid rgba(95,211,203,.28);background:rgba(14,26,43,.45);color:#E4F4F2;border-radius:999px;padding:9px 14px;font:700 .86rem Inter,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s}
 .ix-pill:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(18,163,154,.2);border-color:#5FD3CB}
@@ -55,9 +52,7 @@
 /* Keep the shared .wrap gutter when the showcase wrapper is also .ix-sec. */
 .wrap.ix-sec{padding-left:24px;padding-right:24px}
 .ix-light h2,.ix-light .ix-copy h3,.ix-light .ix-more h3,.ix-light .ix-more-copy h3{color:#0E1A2B}
-.ix-light .ix-lead,.ix-light .ix-copy p,.ix-light .ix-more > p,.ix-light .ix-more-copy p,.ix-light .ix-more-index{color:#3D4A5A}
-.ix-light .ix-more-index a{color:#0C7F78}
-.ix-light .ix-more-index a:hover,.ix-light .ix-more-index a:focus-visible{color:#0E1A2B}
+.ix-light .ix-lead,.ix-light .ix-copy p,.ix-light .ix-more > p,.ix-light .ix-more-copy p{color:#3D4A5A}
 .ix-light .ix-tab,.ix-light .ix-pill{background:#fff;color:#0E1A2B;border-color:#D5DEE6}
 .ix-light .ix-tab[aria-selected="true"],.ix-light .ix-pill[aria-selected="true"]{background:#12A39A;border-color:#12A39A;color:#fff}
 .ix-light .ix-panel,.ix-light .ix-more{background:#fff;border-color:#E2E7EC;box-shadow:0 18px 44px rgba(14,26,43,.08)}
