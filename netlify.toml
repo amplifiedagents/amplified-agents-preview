@@ -473,3 +473,33 @@
   to = "/about"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/industries.html"
+  to = "/industries"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/home-services.html"
+  to = "/industries/home-services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/medical-dental.html"
+  to = "/industries/medical-dental"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/legal.html"
+  to = "/industries/legal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/restaurants.html"
+  to = "/industries/restaurants"
+  status = 301
+  force = true

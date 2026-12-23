@@ -10,6 +10,10 @@ Posts are static HTML in `blog/`. The index is `blog/index.html`, served at `/bl
 
 To add a post, duplicate an existing article, update the title, description, canonical URL, dates, H1, and the BlogPosting and FAQPage JSON-LD (author and publisher stay "Amplified Agents"), then add a card at the top of `blog/index.html`, the URL in `sitemap.xml` and `sitemap.html`, and a clean-URL redirect in `netlify.toml`. There is a longer comment at the top of `blog/index.html`.
 
+## Industry pages
+
+The hub is `industries.html`, served at `/industries`. Each vertical is `industries/<slug>.html`, served at `/industries/<slug>`. The hub is in the Services menu and the footer. Each page is listed in `sitemap.xml` and `sitemap.html`, and given a clean-URL redirect in `netlify.toml`. Video sections use a `data-youtube-id` so a vertical highlight video can replace the current embed after upload.
+
 ## Product pages
 
 Individual product pages live in `products/`, except Citation Builder, which is `citation-builder.html` at `/citation-builder`. They are not in the main menu. Each one is linked from its card in the Individual products section on `packages.html`, listed in `sitemap.xml` and `sitemap.html`, and given a clean-URL redirect in `netlify.toml`.

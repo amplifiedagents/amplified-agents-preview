@@ -1207,3 +1207,27 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .pteaser.p4 .pr.pr-ask{font-size:1.35rem;line-height:1.2;letter-spacing:-.02em}
 .pteaser.p4 .pt-acts{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 @media (max-width:800px){.pt-agency{grid-template-columns:1fr;padding:28px 22px}}
+
+/* Industry hub and vertical landing pages */
+.ind-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ind-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 24px;min-width:0;display:flex;flex-direction:column;gap:10px}
+.ind-card h3{margin:0}
+.ind-card h3 a{color:inherit;text-decoration:none}
+.ind-card h3 a:hover{color:var(--teal-d)}
+.ind-card p{color:var(--muted);margin:0}
+.ind-card .ind-more{margin-top:auto;font-weight:800;color:var(--navy);text-decoration:none}
+.ind-card .ind-more:hover{color:var(--teal-d)}
+.ind-ico{width:44px;height:44px;border-radius:13px;background:var(--teal-l);color:var(--teal-d);display:grid;place-items:center}
+.ind-pains,.ind-work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ind-links{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0}
+.ind-links a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:600;color:#0E1A2B;text-decoration:none;font-size:.95rem}
+.ind-links a:hover{border-color:var(--teal);color:var(--teal-d)}
+.soft .ind-links a{background:#fff}
+.ind-note{max-width:760px;color:#3D4A5A}
+.ahero .agency-note a{color:#5FD3CB;text-decoration:underline;text-underline-offset:3px}
+.ahero .agency-note a:hover,.ahero .agency-note a:focus-visible{color:#fff}
+.ind-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
+.ind-proof div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 16px}
+.ind-proof b{display:block;font:800 1.05rem Montserrat,sans-serif;margin-bottom:4px}
+.ind-proof span{color:var(--muted);font-size:.92rem}
+@media(max-width:900px){.ind-grid,.ind-pains,.ind-work,.ind-proof{grid-template-columns:minmax(0,1fr)}}
