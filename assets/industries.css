@@ -5,9 +5,6 @@
 .ix-sec h2{color:#fff;margin:0 0 12px}
 .ix-sec .ix-lead{max-width:720px;color:#C5D2E0;margin:0 0 28px;font-size:1.08rem}
 .ix-sec{scroll-margin-top:88px}
-.ix-pages{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
-.ix-pages a{display:inline-flex;align-items:center;border:1px solid rgba(95,211,203,.35);border-radius:999px;padding:6px 12px;color:#5FD3CB;font-weight:700;text-decoration:none;background:rgba(255,255,255,.04)}
-.ix-pages a:hover,.ix-pages a:focus-visible{color:#fff;border-color:#5FD3CB}
 .ix-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 22px}
 .ix-tab{appearance:none;border:1.5px solid rgba(95,211,203,.28);background:rgba(255,255,255,.04);color:#E4F4F2;border-radius:999px;padding:11px 16px;font:700 .92rem Inter,sans-serif;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,border-color .2s,color .2s}
 .ix-tab:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(18,163,154,.22);border-color:#5FD3CB;color:#fff}
@@ -58,8 +55,6 @@
 .ix-light .ix-tab[aria-selected="true"],.ix-light .ix-pill[aria-selected="true"]{background:#12A39A;border-color:#12A39A;color:#fff}
 .ix-light .ix-panel,.ix-light .ix-more{background:#fff;border-color:#E2E7EC;box-shadow:0 18px 44px rgba(14,26,43,.08)}
 .ix-light .ix-wins li,.ix-light .ix-agents li{color:#3D4A5A}
-.ix-light .ix-pages a{color:#0C7F78;background:#fff;border-color:#D5DEE6}
-.ix-light .ix-pages a:hover,.ix-light .ix-pages a:focus-visible{color:#0E1A2B;border-color:#12A39A}
 .ix-light .ix-agents a{color:#0C7F78}
 .ix-light .ix-kicker,.ix-light .ix-label{color:#0C7F78}
 .ix-light .ix-acts .btn-navy{background:#0E1A2B;color:#fff}
