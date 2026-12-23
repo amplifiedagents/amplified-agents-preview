@@ -1224,6 +1224,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .ind-links a:hover{border-color:var(--teal);color:var(--teal-d)}
 .soft .ind-links a{background:#fff}
 .ind-note{max-width:760px;color:#3D4A5A}
+.ind-more-callout{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.ind-more-callout h3{margin:0 0 8px}
+.ind-more-callout p{margin:0;color:#3D4A5A;max-width:760px}
+.soft .ind-more-callout{background:#fff}
 .ahero .agency-note a{color:#5FD3CB;text-decoration:underline;text-underline-offset:3px}
 .ahero .agency-note a:hover,.ahero .agency-note a:focus-visible{color:#fff}
 .ind-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
