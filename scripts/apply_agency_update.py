@@ -126,35 +126,35 @@ META = {
 
 # id, title, iso duration, upload date, who label, who href
 TEAM = [
-    ("qZgYIdU3WSE", "Meet Your AI Marketing Team: 7 AI Agents That Run Your Marketing", "PT1M24S", "2026-12-15", None, None),
-    ("u8N2tU2qtsM", "A Day in the Life of Your AI Team: 7 AI Agents Working for a Local Business", "PT2M8S", "2026-12-12", None, None),
-    ("_pgCuUKyEvg", "How Callie, the AI Chat Receptionist, Works", "PT51S", "2026-12-12", "Callie, Chat Receptionist", "/agents/callie-chat-receptionist"),
-    ("Eeb_vVVHxAM", "How Piper, the Voice Receptionist, Answers Calls and Books Appointments", "PT1M9S", "2026-12-12", "Piper, Voice Receptionist", "/agents/piper-voice-receptionist"),
-    ("Ff0XyFHyZoA", "How Jeb, the AI Sales Assistant, Follows Up With Every Lead", "PT1M8S", "2026-12-12", "Jeb, AI Sales Assistant", "/agents/jeb-ai-sales-assistant"),
-    ("8Hj7A7kkeBU", "How Wes, the Website & Report Builder, Builds Pages and Reports", "PT1M8S", "2026-12-12", "Wes, Website and Report Builder", "/agents/wes-website-report-builder"),
-    ("WzS1NPP9RcI", "How Sunny, the Social Media & Content Manager, Writes Posts and Blog Articles", "PT1M7S", "2026-12-12", "Sunny, Social Media and Content Manager", "/agents/sunny-social-media-content-manager"),
-    ("LfTkIKLUZoU", "How Magnus, the Brand Visibility Specialist, Works on Google and AI Search", "PT1M7S", "2026-12-12", "Magnus, Brand Visibility Specialist", "/agents/magnus-brand-visibility-specialist"),
-    ("-7bFS01D54I", "Why Your Business Needs Reggie: More Reviews, Accurate Listings", "PT1M18S", "2026-12-12", "Reggie, Reputation Specialist", "/agents/reggie-reputation-specialist"),
+    ("qZgYIdU3WSE", "Meet Your AI Marketing Team: 7 AI Agents That Run Your Marketing", "PT1M24S", "2026-12-15T00:00:00-06:00", None, None),
+    ("u8N2tU2qtsM", "A Day in the Life of Your AI Team: 7 AI Agents Working for a Local Business", "PT2M8S", "2026-12-12T00:00:00-06:00", None, None),
+    ("_pgCuUKyEvg", "How Callie, the AI Chat Receptionist, Works", "PT51S", "2026-12-12T00:00:00-06:00", "Callie, Chat Receptionist", "/agents/callie-chat-receptionist"),
+    ("Eeb_vVVHxAM", "How Piper, the Voice Receptionist, Answers Calls and Books Appointments", "PT1M9S", "2026-12-12T00:00:00-06:00", "Piper, Voice Receptionist", "/agents/piper-voice-receptionist"),
+    ("Ff0XyFHyZoA", "How Jeb, the AI Sales Assistant, Follows Up With Every Lead", "PT1M8S", "2026-12-12T00:00:00-06:00", "Jeb, AI Sales Assistant", "/agents/jeb-ai-sales-assistant"),
+    ("8Hj7A7kkeBU", "How Wes, the Website & Report Builder, Builds Pages and Reports", "PT1M8S", "2026-12-12T00:00:00-06:00", "Wes, Website and Report Builder", "/agents/wes-website-report-builder"),
+    ("WzS1NPP9RcI", "How Sunny, the Social Media & Content Manager, Writes Posts and Blog Articles", "PT1M7S", "2026-12-12T00:00:00-06:00", "Sunny, Social Media and Content Manager", "/agents/sunny-social-media-content-manager"),
+    ("LfTkIKLUZoU", "How Magnus, the Brand Visibility Specialist, Works on Google and AI Search", "PT1M7S", "2026-12-12T00:00:00-06:00", "Magnus, Brand Visibility Specialist", "/agents/magnus-brand-visibility-specialist"),
+    ("-7bFS01D54I", "Why Your Business Needs Reggie: More Reviews, Accurate Listings", "PT1M18S", "2026-12-12T00:00:00-06:00", "Reggie, Reputation Specialist", "/agents/reggie-reputation-specialist"),
 ]
 PRODUCTS = [
-    ("1mqSO9Ssa6Y", "How to Climb Google Maps: 3 Levels of Online Visibility", "PT1M30S", "2026-12-12", "Google Maps", "/maps-ranking"),
-    ("rH5rB2G74lc", "How Your Business Listings Stay Accurate Everywhere", "PT1M59S", "2026-12-10", "Listing Sync", "/products/listing-sync"),
-    ("eRn4Q-P9NwM", "How Wes Builds Your Website", "PT1M2S", "2026-12-12", "AI Website Builder", "/products/ai-website-builder"),
-    ("tshSb_M_FVA", "How Managed Advertising Works", "PT1M8S", "2026-12-12", None, None),
-    ("yd8xWXO9bCI", "AI Email and Text Campaigns That Work With Your AI Agents", "PT1M22S", "2026-12-12", "Campaigns Pro", "/products/campaigns-pro"),
-    ("5PkkmfDARdY", "Your AI Agents Listen, Then Write Your Posts", "PT1M13S", "2026-12-12", "Social Media Planner", "/products/social-media-planner"),
-    ("TRYScQ8GZp8", "Connect Your CRM, Train Your AI Agents, See Your ROI", "PT1M22S", "2026-12-12", "Self-Updating CRM", "/products/self-updating-crm"),
+    ("1mqSO9Ssa6Y", "How to Climb Google Maps: 3 Levels of Online Visibility", "PT1M30S", "2026-12-12T00:00:00-06:00", "Google Maps", "/maps-ranking"),
+    ("rH5rB2G74lc", "How Your Business Listings Stay Accurate Everywhere", "PT1M59S", "2026-12-10T00:00:00-06:00", "Listing Sync", "/products/listing-sync"),
+    ("eRn4Q-P9NwM", "How Wes Builds Your Website", "PT1M2S", "2026-12-12T00:00:00-06:00", "AI Website Builder", "/products/ai-website-builder"),
+    ("tshSb_M_FVA", "How Managed Advertising Works", "PT1M8S", "2026-12-12T00:00:00-06:00", None, None),
+    ("yd8xWXO9bCI", "AI Email and Text Campaigns That Work With Your AI Agents", "PT1M22S", "2026-12-12T00:00:00-06:00", "Campaigns Pro", "/products/campaigns-pro"),
+    ("5PkkmfDARdY", "Your AI Agents Listen, Then Write Your Posts", "PT1M13S", "2026-12-12T00:00:00-06:00", "Social Media Planner", "/products/social-media-planner"),
+    ("TRYScQ8GZp8", "Connect Your CRM, Train Your AI Agents, See Your ROI", "PT1M22S", "2026-12-12T00:00:00-06:00", "Self-Updating CRM", "/products/self-updating-crm"),
 ]
 EXPLAIN = [
-    ("vq607DHLhAs", "How Much Time and Money Can AI Agents Save You? (Whiteboard)", "PT2M1S", "2026-12-16", None, None),
-    ("uCEqcHB5MVI", 'What "AI-Native" Really Means for Your Small Business', "PT1M5S", "2026-12-12", None, None),
-    ("9lSGnjWHZ8E", "Done-for-You Marketing: One AI Team, One Dashboard, One Bill", "PT1M30S", "2026-12-12", None, None),
+    ("vq607DHLhAs", "How Much Time and Money Can AI Agents Save You? (Whiteboard)", "PT2M1S", "2026-12-16T00:00:00-06:00", None, None),
+    ("uCEqcHB5MVI", 'What "AI-Native" Really Means for Your Small Business', "PT1M5S", "2026-12-12T00:00:00-06:00", None, None),
+    ("9lSGnjWHZ8E", "Done-for-You Marketing: One AI Team, One Dashboard, One Bill", "PT1M30S", "2026-12-12T00:00:00-06:00", None, None),
 ]
 LOCAL = [
     (
         "https://amplifiedagents.ai/assets/video/website-how-it-works.mp4",
         "Why your website matters",
-        "2026-12-04",
+        "2026-12-04T00:00:00-06:00",
         "/assets/video/website-how-it-works.mp4",
         "/assets/video/website-how-it-works-poster.jpg",
         "A short animated explainer from Wes's page on why the website matters, next to how he builds and updates a site you can change in plain language.",
@@ -162,7 +162,7 @@ LOCAL = [
     (
         "https://amplifiedagents.ai/assets/video/listings-how-it-works.mp4",
         "How we keep your business info accurate across directories",
-        "2026-12-04",
+        "2026-12-04T00:00:00-06:00",
         "/assets/video/listings-how-it-works.mp4",
         "/assets/video/listings-poster.jpg",
         "A short walkthrough from Reggie's page, using a fictional business, of how your name, phone, address, and hours stay aligned across directories.",
@@ -170,7 +170,7 @@ LOCAL = [
     (
         "https://amplifiedagents.ai/assets/video/advertising-how-it-works.mp4",
         "How digital advertising reaches your customers",
-        "2026-12-04",
+        "2026-12-04T00:00:00-06:00",
         "/assets/video/advertising-how-it-works.mp4",
         "/assets/video/advertising-how-it-works-poster.jpg",
         "A short animated explainer from Jeb's page on how digital advertising reaches customers, alongside the follow-up work he does by email and text.",

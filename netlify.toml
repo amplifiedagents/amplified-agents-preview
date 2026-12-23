@@ -10,6 +10,8 @@
 #
 # Indexing is on. /thank-you keeps a noindex meta and is omitted from
 # sitemap.xml. robots.txt allows crawling and points at the sitemap.
+# sitemap.xml lists only live canonical 200 URLs. Redirect sources such as
+# /pricing and the retired agent aliases stay out of the sitemap.
 
 [build]
   publish = "."
@@ -331,15 +333,18 @@
   status = 301
   force = true
 
+# /blog is a directory (blog/index.html). Netlify Pretty URLs serve the
+# index at /blog/ and 301 /blog to /blog/. Point .html aliases at /blog/
+# so they do not stop on the slashless URL and redirect a second time.
 [[redirects]]
   from = "/blog.html"
-  to = "/blog"
+  to = "/blog/"
   status = 301
   force = true
 
 [[redirects]]
   from = "/blog/index.html"
-  to = "/blog"
+  to = "/blog/"
   status = 301
   force = true
 
