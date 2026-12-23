@@ -1207,6 +1207,15 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .pteaser.p4 .pr.pr-ask{font-size:1.35rem;line-height:1.2;letter-spacing:-.02em}
 .pteaser.p4 .pt-acts{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
 @media (max-width:800px){.pt-agency{grid-template-columns:1fr;padding:28px 22px}}
+@media (max-width:640px){
+ /* Center button rows only where the card or CTA copy is already centered. */
+ .center .hbtns,
+ .center .pt-acts,
+ .center .path-acts,
+ .pkg-cta{justify-content:center}
+ .center .pt-acts{align-items:center}
+ .pteaser.p4 .pt .btn{width:100%}
+}
 
 /* Industry hub and vertical landing pages */
 .ind-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
