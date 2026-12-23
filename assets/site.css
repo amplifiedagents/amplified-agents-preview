@@ -1224,6 +1224,10 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .ind-links a:hover{border-color:var(--teal);color:var(--teal-d)}
 .soft .ind-links a{background:#fff}
 .ind-note{max-width:760px;color:#3D4A5A}
+.ind-more-callout{margin-top:28px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 26px}
+.ind-more-callout h3{margin:0 0 8px}
+.ind-more-callout p{margin:0;color:#3D4A5A;max-width:760px}
+.soft .ind-more-callout{background:#fff}
 .ahero .agency-note a{color:#5FD3CB;text-decoration:underline;text-underline-offset:3px}
 .ahero .agency-note a:hover,.ahero .agency-note a:focus-visible{color:#fff}
 .ind-proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:8px}
@@ -1231,3 +1235,50 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .ind-proof b{display:block;font:800 1.05rem Montserrat,sans-serif;margin-bottom:4px}
 .ind-proof span{color:var(--muted);font-size:.92rem}
 @media(max-width:900px){.ind-grid,.ind-pains,.ind-work,.ind-proof{grid-template-columns:minmax(0,1fr)}}
+
+/* DIY packages vs a real marketing agency, shown with plan comparison */
+.path-compare{margin-top:48px}
+.path-compare h2{margin:0 0 12px}
+.path-lead{max-width:760px;color:#3D4A5A;margin:0 0 22px}
+.path-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:20px;align-items:stretch}
+.path-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px 26px 24px;display:flex;flex-direction:column;min-width:0}
+.path-kicker{margin:0 0 8px;font:800 .74rem Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-d)}
+.path-card h3{margin:0 0 10px;font-size:clamp(1.25rem,2vw,1.55rem)}
+.path-card p{color:var(--muted);margin:0 0 14px}
+.path-card p a{color:var(--teal-d);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.path-card ul{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:8px}
+.path-card li{position:relative;padding-left:24px;color:#3D4A5A;font-size:.95rem;line-height:1.45}
+.path-card li::before{content:"";position:absolute;left:0;top:.28em;width:15px;height:15px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.2l2.6 2.5L12 5.4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/11px no-repeat}
+.path-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.path-acts .btn{white-space:normal;text-align:center}
+.path-line{background:#fff;color:var(--navy);box-shadow:inset 0 0 0 1.5px var(--line)}
+.path-line:hover{box-shadow:inset 0 0 0 1.5px var(--teal);color:var(--teal-d)}
+.path-card.featured{background:linear-gradient(160deg,#0E1A2B 0%,#12343a 100%);border-color:#12A39A;box-shadow:0 18px 44px rgba(18,163,154,.18)}
+.path-card.featured .path-kicker{color:var(--mint)}
+.path-card.featured h3{color:#fff}
+.path-card.featured p,.path-card.featured li{color:#C5D2E0}
+.path-card.featured p a{color:var(--mint)}
+.path-card.featured p a:hover,.path-card.featured p a:focus-visible{color:#fff}
+.path-creds{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.path-creds span{border:1px solid rgba(95,211,203,.4);border-radius:999px;padding:5px 10px;font:700 .75rem Inter,sans-serif;color:#E4F4F2;background:rgba(95,211,203,.08)}
+.soft .path-card:not(.featured){background:#fff}
+.path-chart{margin:0 0 28px}
+.path-chart h3{margin:0 0 12px;font-size:clamp(1.15rem,2vw,1.35rem)}
+.path-chart-scroll{overflow-x:auto}
+.path-chart table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:640px}
+.path-chart th,.path-chart td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:.94rem;line-height:1.45}
+.path-chart tr:last-child th,.path-chart tr:last-child td{border-bottom:0}
+.path-chart thead th{background:var(--navy);color:#fff;font:800 .82rem Montserrat,sans-serif;letter-spacing:.02em}
+.path-chart thead th span{display:block;margin-top:4px;font:600 .75rem Inter,sans-serif;letter-spacing:0;color:#5FD3CB}
+.path-chart tbody th{font:800 .9rem Montserrat,sans-serif;color:var(--navy);width:28%}
+.path-chart td.agency{background:#F3FFFD;color:#0E1A2B;font-weight:600}
+.path-chart .same{font-weight:800;color:var(--teal-d)}
+@media (max-width:800px){.path-grid{grid-template-columns:minmax(0,1fr)}.path-card{padding:24px 20px 20px}}
+@media (max-width:700px){
+ .path-chart table,.path-chart tbody,.path-chart tr,.path-chart td,.path-chart tbody th{display:block;width:100%;min-width:0}
+ .path-chart table{min-width:0}
+ .path-chart thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ .path-chart tbody th{padding-bottom:6px;border-bottom:0}
+ .path-chart td[data-label]::before{content:attr(data-label);display:block;margin-bottom:4px;font:800 .7rem Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-d)}
+ .path-chart td.agency{border-radius:0 0 12px 12px}
+}
