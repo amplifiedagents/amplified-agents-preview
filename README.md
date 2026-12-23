@@ -12,7 +12,7 @@ To add a post, duplicate an existing article, update the title, description, can
 
 ## Industry pages
 
-The hub is `industries.html`, served at `/industries`. Each vertical is `industries/<slug>.html`, served at `/industries/<slug>`. The hub is in the Services menu and the footer. Each page is listed in `sitemap.xml` and `sitemap.html`, and given a clean-URL redirect in `netlify.toml`. Video sections use a `data-youtube-id` so a vertical highlight video can replace the current embed after upload.
+The hub is `industries.html`, served at `/industries`. Each vertical is `industries/<slug>.html`, served at `/industries/<slug>`. The hub is in the Services menu and the footer. Featured verticals are home services, medical and dental, legal, and restaurants. Auto repair, veterinarians, spas, salons, fitness, real estate, and accounting have full pages too, linked from “More industries we serve” and kept out of the top menu. Each page is listed in `sitemap.xml` and `sitemap.html`, and given a clean-URL redirect in `netlify.toml`. Video sections use a `data-youtube-id` so a vertical highlight video can replace the current embed after upload. The seven additional verticals omit the video section until a dedicated highlight is ready.
 
 ## Product pages
 

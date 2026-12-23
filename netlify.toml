@@ -503,3 +503,45 @@
   to = "/industries/restaurants"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/industries/auto-repair.html"
+  to = "/industries/auto-repair"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/veterinarians.html"
+  to = "/industries/veterinarians"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/spas.html"
+  to = "/industries/spas"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/salons.html"
+  to = "/industries/salons"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/fitness.html"
+  to = "/industries/fitness"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/real-estate.html"
+  to = "/industries/real-estate"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/industries/accounting.html"
+  to = "/industries/accounting"
+  status = 301
+  force = true
