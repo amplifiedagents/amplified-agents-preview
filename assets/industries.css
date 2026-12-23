@@ -49,6 +49,9 @@
 .ix-more-panel .ix-scene{aspect-ratio:1/1}
 .ix-more-copy h3{margin:0 0 8px}
 .ix-more-copy p{margin:0 0 12px;color:#C5D2E0}
+.ix-all{display:flex;align-items:center;justify-content:space-between;gap:14px 20px;margin-top:22px;padding:14px 18px;border-radius:18px;background:rgba(255,255,255,.05);border:1px solid rgba(95,211,203,.2)}
+.ix-all p{margin:0;color:#C5D2E0;font-size:.95rem;line-height:1.45;min-width:0}
+.ix-all .btn{flex:none}
 .ix-hub .ix-sec,.sec .ix-sec{padding-top:0;padding-bottom:0;background:transparent;color:inherit}
 .ix-light{background:#F6F8FA;color:#0E1A2B;padding:72px 0}
 .ix-light .ix-sec{background:transparent;padding-top:0;padding-bottom:0;color:#0E1A2B}
@@ -79,6 +82,10 @@
 }
 @media (max-width:768px){
  .wrap,.wrap.ix-sec{padding-left:24px;padding-right:24px}
+}
+@media (max-width:720px){
+ .ix-all{flex-wrap:wrap}
+ .ix-all .btn{width:100%}
 }
 @media (max-width:640px){
  /* Dock agent pills under the scene so the fixed chat launcher cannot cover them. */
