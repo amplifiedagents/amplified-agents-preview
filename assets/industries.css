@@ -46,9 +46,11 @@
 .ix-more-panel .ix-scene{aspect-ratio:1/1}
 .ix-more-copy h3{margin:0 0 8px}
 .ix-more-copy p{margin:0 0 12px;color:#C5D2E0}
-.ix-hub .ix-sec,.sec .ix-sec{padding:0;background:transparent;color:inherit}
+.ix-hub .ix-sec,.sec .ix-sec{padding-top:0;padding-bottom:0;background:transparent;color:inherit}
 .ix-light{background:#F6F8FA;color:#0E1A2B;padding:72px 0}
-.ix-light .ix-sec{background:transparent;padding:0;color:#0E1A2B}
+.ix-light .ix-sec{background:transparent;padding-top:0;padding-bottom:0;color:#0E1A2B}
+/* Keep the shared .wrap gutter when the showcase wrapper is also .ix-sec. */
+.wrap.ix-sec{padding-left:24px;padding-right:24px}
 .ix-light h2,.ix-light .ix-copy h3,.ix-light .ix-more h3,.ix-light .ix-more-copy h3{color:#0E1A2B}
 .ix-light .ix-lead,.ix-light .ix-copy p,.ix-light .ix-more > p,.ix-light .ix-more-copy p{color:#3D4A5A}
 .ix-light .ix-tab,.ix-light .ix-pill{background:#fff;color:#0E1A2B;border-color:#D5DEE6}
@@ -61,7 +63,7 @@
 .ix-light .shead{margin-bottom:8px}
 .ix-light .shead .ix-lead{margin-top:10px}
 @media (max-width:900px){
- .ix-sec{padding:64px 0}
+ .ix-sec{padding-top:64px;padding-bottom:64px}
  .ix-panel,.ix-more-panel{grid-template-columns:minmax(0,1fr);padding:20px}
  .ix-visual{order:-1}
  .ix-agents{grid-template-columns:minmax(0,1fr)}
@@ -70,10 +72,21 @@
  .ix-avatar{padding:3px 10px 3px 3px}
  .ix-avatar small{display:none}
 }
+@media (max-width:768px){
+ .wrap,.wrap.ix-sec{padding-left:24px;padding-right:24px}
+}
+@media (max-width:640px){
+ /* Dock agent pills under the scene so the fixed chat launcher cannot cover them. */
+ .ix-visual{display:flex;flex-direction:column;align-items:stretch;gap:10px}
+ .ix-avatars{position:static;right:auto;bottom:auto;left:auto;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:flex-start;gap:8px}
+ .ix-avatar{max-width:100%}
+}
 @media (max-width:560px){
  .ix-tab,.ix-pill{padding:9px 12px;font-size:.84rem}
- .ix-avatars{flex-direction:column;align-items:flex-end}
  .ix-metric{font-size:.7rem;padding:6px 10px}
+}
+@media (max-width:480px){
+ .wrap,.wrap.ix-sec{padding-left:24px;padding-right:24px}
 }
 @media (prefers-reduced-motion:reduce){
  .ix-tab,.ix-pill,.js .ix-panel.is-on,.js .ix-more-panel.is-on{transition:none;animation:none}
