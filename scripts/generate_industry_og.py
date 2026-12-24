@@ -32,77 +32,77 @@ INDUSTRIES = [
     (
         "home-services",
         "HOME SERVICES",
-        ["Home services", "marketing"],
+        ["Home Services", "Marketing"],
         "home-services.webp",
         (0.42, 0.52),
     ),
     (
         "medical-dental",
         "MEDICAL AND DENTAL",
-        ["Medical and", "dental marketing"],
+        ["Medical & Dental", "Marketing"],
         "medical-dental.webp",
         (0.46, 0.55),
     ),
     (
         "legal",
         "LEGAL",
-        ["Law firm", "marketing"],
+        ["Law Firm", "Marketing"],
         "legal.webp",
         (0.52, 0.58),
     ),
     (
         "restaurants",
         "RESTAURANTS",
-        ["Restaurant", "marketing"],
+        ["Restaurant", "Marketing"],
         "restaurants.webp",
         (0.46, 0.52),
     ),
     (
         "auto-repair",
         "AUTO REPAIR",
-        ["Auto repair", "marketing"],
+        ["Auto Repair", "Marketing"],
         "auto-repair.webp",
         (0.50, 0.40),
     ),
     (
         "veterinarians",
         "VETERINARIANS",
-        ["Veterinary", "marketing"],
+        ["Veterinary", "Marketing"],
         "veterinarians.webp",
         (0.58, 0.48),
     ),
     (
         "spas",
         "SPAS",
-        ["Spa and med spa", "marketing"],
+        ["Spa & Med Spa", "Marketing"],
         "spas.webp",
         (0.50, 0.58),
     ),
     (
         "salons",
         "SALONS",
-        ["Salon and", "barbershop marketing"],
+        ["Salon &", "Barbershop", "Marketing"],
         "salons.webp",
         (0.48, 0.58),
     ),
     (
         "fitness",
         "FITNESS",
-        ["Gym and fitness", "marketing"],
+        ["Gym & Fitness", "Marketing"],
         "fitness.webp",
         (0.50, 0.62),
     ),
     (
         "real-estate",
         "REAL ESTATE",
-        ["Real estate", "marketing"],
+        ["Real Estate", "Marketing"],
         "real-estate.webp",
         (0.46, 0.52),
     ),
     (
         "accounting",
         "ACCOUNTING",
-        ["CPA and", "accounting marketing"],
+        ["CPA &", "Accounting", "Marketing"],
         "accounting.webp",
         (0.52, 0.48),
     ),
@@ -217,10 +217,10 @@ def render_hub() -> Image.Image:
         card.alpha_composite(border, (x, y))
 
     eyebrow_font = ImageFont.truetype(str(FONT_SEMI), 22)
-    headline_font = fit_font(["Industries", "we serve"], 520, start=62)
+    headline_font = fit_font(["Industries", "We Serve"], 520, start=62)
     draw.text((56, 128), "INDUSTRIES", font=eyebrow_font, fill=MINT)
     draw.text((56, 176), "Industries", font=headline_font, fill=WHITE)
-    draw.text((56, 176 + headline_font.size * 1.12), "we serve", font=headline_font, fill=WHITE)
+    draw.text((56, 176 + headline_font.size * 1.12), "We Serve", font=headline_font, fill=WHITE)
     bar_y = 176 + headline_font.size * 1.12 * 2 + 18
     draw.rectangle([(56, bar_y), (204, bar_y + 8)], fill=TEAL)
     paste_logo(card, 56, H - 92, 46)
