@@ -1017,13 +1017,16 @@ main[id],main [id]{scroll-margin-top:calc(var(--header-h) + 20px)}
 .post-cta p{color:#C5D2E0}
 .post-cta a:not(.btn){color:var(--mint);font-weight:700}
 .post-cta .hbtns{justify-content:flex-start;margin-top:var(--hero-cta-gap)}
+.post-cta.center{text-align:center}
+.post-cta.center .hbtns{justify-content:center}
 .related{margin-top:28px;padding-top:8px}
 .related ul{padding-left:1.15em}
 @media (max-width:600px){
  .postcard{padding:20px 18px}
  .postcard h2{font-size:1.2rem}
- .post-cta{padding:22px 18px}
+ .post-cta{padding:22px 20px}
  .post-cta .btn{width:100%}
+ .post-cta.center .hbtns{justify-content:center}
 }
 
 /* /maps-ranking — Online Visibility levels */
