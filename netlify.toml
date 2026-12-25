@@ -349,6 +349,12 @@
   force = true
 
 [[redirects]]
+  from = "/blog/how-to-rank-in-chatgpt-and-ai-search.html"
+  to = "/blog/how-to-rank-in-chatgpt-and-ai-search"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/blog/ai-marketing-for-small-businesses-2027.html"
   to = "/blog/ai-marketing-for-small-businesses-2027"
   status = 301
