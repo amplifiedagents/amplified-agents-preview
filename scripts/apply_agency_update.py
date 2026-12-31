@@ -20,11 +20,11 @@ HOME_DESC = (
     "A full marketing agency: AI agents that work around the clock, plus a professional team that can plan, build, and run your marketing."
 )
 FAQ_TITLE = "Marketing FAQ | Amplified Agents"
-FAQ_DESC = "Answers on packages, prices, the seven AI agents, our marketing team, and the Done-For-You Website."
+FAQ_DESC = "Find answers about Amplified Agents packages, pricing, our seven AI agents, working with our marketing team, and the Full-Service Agency option."
 DFY_TITLE = "Done-For-You Website | Amplified Agents"
 DFY_DESC = "Our team designs, builds, and maintains your website. Hosting, updates, and a real person for changes. Ask for pricing."
 VIDEOS_TITLE = "AI Marketing Videos | Amplified Agents"
-VIDEOS_DESC = "Watch the AI team, product walkthroughs, and short explainers. Subscribe on YouTube for new videos."
+VIDEOS_DESC = "Watch videos introducing our AI team, with product walkthroughs and short marketing explainers. Subscribe to our YouTube channel for new videos."
 AGENCY_LINE = "Amplified Agents is a full marketing agency: AI agents plus a professional team that can run everything for you."
 FOOTER_OLD = "An in-house AI marketing team for local businesses, set up and managed by real marketers."
 FOOTER_NEW = "AI agents plus a professional marketing team."
