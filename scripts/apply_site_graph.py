@@ -789,7 +789,7 @@ def home_graph(html: str, catalog: dict) -> dict:
     videos = video_nodes_for(html, catalog, True)
     graph = [
         {
-            "@type": ["Organization", "ProfessionalService", "MarketingAgency"],
+            "@type": ["Organization", "ProfessionalService"],
             "@id": ORG,
             "name": "Amplified Agents",
             "url": ORIGIN,
