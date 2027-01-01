@@ -239,6 +239,7 @@ PATH_IDS = {
     "/agents/jeb-ai-sales-assistant": "https://amplifiedagents.ai/agents/jeb-ai-sales-assistant#service",
     "/agents/magnus-brand-visibility-specialist": "https://amplifiedagents.ai/agents/magnus-brand-visibility-specialist#service",
     "/agents/wes-website-report-builder": "https://amplifiedagents.ai/agents/wes-website-report-builder#service",
+    "/blog/meet-amplifyedge-full-service-marketing-agency": "https://amplifiedagents.ai/blog/meet-amplifyedge-full-service-marketing-agency#article",
     "/blog/can-you-use-ai-to-do-your-marketing": "https://amplifiedagents.ai/blog/can-you-use-ai-to-do-your-marketing#article",
     "/blog/how-to-rank-in-chatgpt-and-ai-search": "https://amplifiedagents.ai/blog/how-to-rank-in-chatgpt-and-ai-search#article",
     "/blog/ai-email-and-text-campaigns": "https://amplifiedagents.ai/blog/ai-email-and-text-campaigns#article",
@@ -933,6 +934,7 @@ def blog_index_graph(html: str) -> dict:
     posts = [
         ref(PATH_IDS[path])
         for path in [
+            "/blog/meet-amplifyedge-full-service-marketing-agency",
             "/blog/can-you-use-ai-to-do-your-marketing",
             "/blog/how-to-rank-in-chatgpt-and-ai-search",
             "/blog/ai-email-and-text-campaigns",
